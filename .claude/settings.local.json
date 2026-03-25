@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch",
+      "mcp__robinhood__robinhood_login",
+      "mcp__robinhood__get_account_profile",
+      "mcp__robinhood__get_stock_quote",
+      "mcp__robinhood__get_historical_data",
+      "mcp__robinhood__get_option_chain",
+      "mcp__robinhood__get_option_instruments",
+      "mcp__robinhood__get_option_greeks",
+      "mcp__robinhood__get_option_positions",
+      "mcp__open-stocks__*",
+      "mcp__trayd__check_login_status",
+      "mcp__trayd__get_quote",
+      "mcp__trayd__get_portfolio",
+      "mcp__trayd__get_positions",
+      "mcp__trayd__get_open_orders",
+      "mcp__trayd__*",
+      "Bash(pwsh -File scripts/trading-pipeline.ps1 -Mode premarket)",
+      "Bash(cmd.exe /c \"where pwsh\")",
+      "Bash(cmd.exe /c \"where powershell\")",
+      "Bash(powershell.exe -File \"C:\\\\Users\\\\toboi\\\\Powershell\\\\Robinhood\\\\scripts\\\\trading-pipeline.ps1\" -Mode premarket)",
+      "WebSearch"
+    ]
+  }
+}

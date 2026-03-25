@@ -1,0 +1,56 @@
+{
+  "date": "2026-03-19",
+  "session": "mid-day",
+  "watchlist": [
+    {
+      "ticker": "RKLB",
+      "bias": "long",
+      "entry": 71.65,
+      "stop": 69.50,
+      "target1": 76.00,
+      "target2": 78.20,
+      "catalyst": "+3.17% in a -0.6% SPY day. Strongest relative strength. Space/defense momentum.",
+      "status": "watching"
+    },
+    {
+      "ticker": "PLTR",
+      "bias": "long",
+      "entry": 154.00,
+      "stop": 151.50,
+      "target1": 159.30,
+      "target2": 161.80,
+      "catalyst": "+0.97% green in red market. Defense/AI narrative. Cap position size.",
+      "status": "watching"
+    },
+    {
+      "ticker": "AMD",
+      "bias": "long",
+      "entry": 199.70,
+      "stop": 197.50,
+      "target1": 202.50,
+      "target2": 204.00,
+      "catalyst": "Existing position. Flat — hold with stop.",
+      "status": "active"
+    },
+    {
+      "ticker": "MU",
+      "bias": "sell",
+      "entry": 465.52,
+      "stop": null,
+      "target1": null,
+      "target2": null,
+      "catalyst": "CLOSE POSITION. Earnings miss, -6% gap down. Cut loss at -$36.",
+      "status": "SELL"
+    },
+    {
+      "ticker": "NBIS",
+      "bias": "long",
+      "entry": 118.50,
+      "stop": 116.00,
+      "target1": 125.00,
+      "target2": 128.00,
+      "catalyst": "Holding green +0.32%. Needs volume confirmation before entry.",
+      "status": "watching"
+    }
+  ]
+}
